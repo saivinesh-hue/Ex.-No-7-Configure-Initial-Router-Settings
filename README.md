@@ -1,5 +1,5 @@
 ## Ex. No: 7 – Configure Initial Router Settings
-# Date: ___________
+# Date: 26/11/26
 ________________________________________
 # Objective
 To perform basic router configuration tasks in Cisco Packet Tracer including:<br>
@@ -17,6 +17,9 @@ ________________________________________<br>
 ________________________________________<br>
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot here showing Router R1 and PC with console connection)
+
+<img width="460" height="192" alt="Screenshot 2026-11-26 160102" src="https://github.com/user-attachments/assets/918891e5-a864-47c1-9344-67b8e6c51191" />
+
 ________________________________________
 # Procedure
 # Part 1: Verify the Default Router Configuration
@@ -84,6 +87,18 @@ ________________________________________
 •	MOTD banner display<br>
 •	Password prompts<br>
 •	Saved configuration in NVRAM and flash<br>
+
+<img width="1917" height="1076" alt="Screenshot 2026-11-26 160316" src="https://github.com/user-attachments/assets/23359e0a-73c7-4234-bbdf-3805f4a5d2e7" />
+
+
+<img width="1007" height="1062" alt="Screenshot 2026-11-26 160332" src="https://github.com/user-attachments/assets/7aa87250-5a6b-49c6-8494-6d037d90713b" />
+
+
+<img width="607" height="432" alt="Screenshot 2026-11-26 160355" src="https://github.com/user-attachments/assets/f15e396f-f15e-4076-94c4-9f0f0785957f" />
+
+
+<img width="943" height="305" alt="Screenshot 2026-11-26 160402" src="https://github.com/user-attachments/assets/56dc588f-07b5-4272-a2a5-098ebf4266cf" />
+
 ________________________________________
 # Result
 The router was successfully configured with hostname, banner, encrypted passwords, and secure console access. The configuration was verified and saved to NVRAM and flash, ensuring persistence across reboots.
